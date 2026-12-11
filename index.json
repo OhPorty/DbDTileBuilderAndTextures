@@ -30,7 +30,7 @@
       "id": "dbd_tile_builder",
       "name": "OhPorty's DbD Blueprint/Tile Builder",
       "tagline": "Rebuild DbD tiles, maps and uMaps from FModel exports",
-      "version": "1.0.36",
+      "version": "1.0.37",
       "type": "add-on",
       "maintainer": "OhPorty",
       "license": [
@@ -44,9 +44,9 @@
         "Import-Export",
         "Object"
       ],
-      "archive_url": "./dbd_tile_builder-1.0.36.zip",
+      "archive_url": "./dbd_tile_builder-1.0.37.zip",
       "archive_size": 131273,
-      "archive_hash": "sha256:45352e3558695f4aec77a7687d64ef9572f3b749e13920a173c015dd8776526c"
+      "archive_hash": "sha256:652c9b322aa511d8b577a0ed378b156856566a3e5eb7fce35ca5c9fd2538df6c"
     }
   ]
 }
